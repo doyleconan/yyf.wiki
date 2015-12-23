@@ -8,3 +8,6 @@
 * 扩展开放情况
 经过劳模的建议，决定基本设定开放到pathfinder society legal范围，不需要CP购买扩展。   
 超过pathfinder society legal的靠特殊机制解决。
+
+* 开团时间
+团时间会和劳模的RoRL错开，RoRL告一段落的时候，可以切换到这个团上来。当然最近比较忙，至少一月中之后开始吧。
