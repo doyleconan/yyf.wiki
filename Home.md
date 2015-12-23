@@ -1,4 +1,3 @@
-#Ultimate YY Fantasy
-###极限YY团
+###Ultimate YY Fantasy - 极限YY团
 
 
