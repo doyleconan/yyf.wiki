@@ -2,12 +2,11 @@
 
 本着让PC测试各种极限YY配置，T门剧情都开心的思路。同时也让劳模能稍微歇一下，并跑个自己的PC，准备开这个极限YY团。
 
-* 基本规则
+* 基本规则   
 鉴于大家现在都对pathfinder更熟悉了，就以pathfinder为基准。
 
-* 扩展开放情况
-经过劳模的建议，决定基本设定开放到[pathfinder society legal](http://paizo.com/pathfinderSociety/about/additionalResources)范围，不需要CP购买扩展。   
-超过[pathfinder society legal](http://paizo.com/pathfinderSociety/about/additionalResources)的靠特殊机制解决。
+* 扩展开放情况   
+经过劳模的建议，决定基本设定开放到[pathfinder society legal](http://paizo.com/pathfinderSociety/about/additionalResources)范围，不需要CP购买扩展。超过[pathfinder society legal](http://paizo.com/pathfinderSociety/about/additionalResources)的靠特殊机制解决。
 
-* 开团时间
+* 开团时间   
 团时间会和劳模的RoRL错开，RoRL告一段落的时候，可以切换到这个团上来。当然最近比较忙，至少一月中之后开始吧。
