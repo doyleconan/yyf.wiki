@@ -7,4 +7,4 @@
 
 * 扩展开放情况
 经过劳模的建议，决定基本设定开放到pathfinder society legal范围，不需要CP购买扩展。   
-超过pathfinder society legal的靠特殊机制解决
+超过pathfinder society legal的靠特殊机制解决。
