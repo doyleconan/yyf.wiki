@@ -16,6 +16,6 @@ Servant和Master是独立的两个玩家，可以独立行事。Servant并不需
 令咒系统的基本目的是第一可以限制Servant PC不要太离谱，同时，可以让Master PC尝试一下特殊build的效果。
 * 每次召唤期内Master PC可以有3次机会使用令咒，限制Servant PC的行动。
 * 使用令咒后，Master可以选择以下两种结算方式    
-1.Master PC可以以Servant PC的身份行动一轮。   
-2.在24小时内，Servant PC做出与令咒内容相悖的所有d20判定获得-8减值 (是否相悖，以Master玩家提出要求，DM判定为准)
+1.Master PC可以以Servant PC的身份行动一轮。且该轮Master和Servant所有d20判定获得+1无属性加值，或选择一项d20判定获得+8无属性加值。   
+2.在24小时内，Servant PC做出与令咒内容相悖的所有d20判定获得-8无属性减值 (是否相悖，以Master玩家提出要求，DM判定为准)
 
