@@ -13,4 +13,7 @@ Servant和Master是独立的两个玩家，可以独立行事。Servant并不需
 * 如无特殊特殊条件或者DM允许，同一build的Servant不得被连续召唤，同一玩家也不能连续使用Servant人物。Servant build的间歇期为3个月，玩家的间歇期为1个月。
 
 ### 令咒系统
-还没想好怎么设计，原意是可以让Master PC可以有3次机会限制Servant PC的行动。但具体怎么结算还没想好。
+令咒系统的基本目的是第一可以限制Servant PC不要太离谱，同时，可以让Master PC尝试一下特殊build的效果。
+* 每次召唤期内Master PC可以有3次机会使用令咒，限制Servant PC的行动。
+* 使用令咒后，Master可以选择以下两种结算方式 1.Master PC可以以Servant PC的身份行动一轮。2.在24小时内，Servant PC做出与令咒内容相悖的所有d20判定获得-8减值
+
