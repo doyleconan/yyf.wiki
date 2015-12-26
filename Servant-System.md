@@ -4,3 +4,10 @@
 
 任何标准玩家(标准build，PFS legal扩展配置)可以通过召唤Servant的形式，召唤Servant PC。被召唤的Servant也是一个普通PC，由另外的PC操纵。
 Servant和Master是独立的两个玩家，可以独立行事。Servant并不需要完全听从Master的指令（虽然从道理上应该听从）。唯一的限制是，Master和Servant必须同时参加冒险，也就是说，队伍中Master和Servant的比例至少是1:1。
+
+### Servant召唤限制
+为避免各种变态build的出现，但又允许PC玩爽任何一种想要玩的build，Servant PC有如下限制。
+* 使用Servant PC需要消耗10CP，这个CP由被召唤的Servant玩家承担
+* Servant只能在游戏中存在有限的时间 (真实世界时间1个月)
+* Servant必须是英灵，被召唤的Servant PC需要为该PC提供至少100字的背景故事，解释该build的成因(不计入CP)
+* 如无特殊特殊条件或者DM允许，同一build的Servant不得被连续召唤，同一玩家也不能连续使用Servant人物。Servant build的间歇期为3个月，玩家的间歇期为1个月。
