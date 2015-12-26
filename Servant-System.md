@@ -11,6 +11,3 @@ Servant和Master是独立的两个玩家，可以独立行事。Servant并不需
 * Servant只能在游戏中存在有限的时间 (真实世界时间1个月)
 * Servant必须是英灵，被召唤的Servant PC需要为该PC提供至少100字的背景故事，解释该build的成因(不计入CP)
 * 如无特殊特殊条件或者DM允许，同一build的Servant不得被连续召唤，同一玩家也不能连续使用Servant人物。Servant build的间歇期为3个月，玩家的间歇期为1个月。
-
-### 令咒系统
-* Master玩家可以有3次机会，强制Servant玩家服从自己的指示行事
