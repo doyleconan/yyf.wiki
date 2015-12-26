@@ -17,5 +17,6 @@ Servant和Master是独立的两个玩家，可以独立行事。Servant并不需
 * 每次召唤期内Master PC可以有3次机会使用令咒，限制Servant PC的行动。
 * 使用令咒后，Master可以选择以下两种结算方式    
 1.Master PC可以以Servant PC的身份行动一轮。且该轮Master和Servant所有d20判定获得+1无属性加值，或选择一项d20判定获得+8无属性加值。   
-2.在24小时内，Servant PC做出与令咒内容相悖的所有d20判定获得-8无属性减值 (是否相悖，以Master玩家提出要求，DM判定为准)
+2.在24小时内，Servant PC做出与令咒内容相悖的所有d20判定获得-8无属性减值 (是否相悖，以Master玩家提出要求，DM判定为准)   
+无属性的意思就是跟任何其他buff都叠加
 
