@@ -1,0 +1,1 @@
+* 除特殊理由，禁止roll HP。如果玩家选择roll HP，roll点由DM完成。
