@@ -4,8 +4,8 @@
 
 
 ##故事背景
-1689 A.D. Paris, France, Europe
+1689 A.D. Paris, France, Europe   
 西元1689年，驰名欧洲的魔法师协会Gustave Eiffel在欧洲的中心，世界之都Paris建造了世界最高的魔法塔，Eiffel Tower。Eiffel大法师会决定在1689年的3月31日举行盛大的揭幕典礼，邀请全世界的冒险者一睹这一盛况。世界各地的冒险者都纷纷向往着能够参加这一盛大的庆典。
 
-1689 A.D. Rochester, UK, Europe
+1689 A.D. Rochester, UK, Europe   
 与France隔海相望的England，也有许多冒险者向往着参加Eiffel魔法塔的揭幕仪式，然而需要跨过大洋，路途遥远，并不是一般人能做到的。然而这却也难不倒真正的冒险家们，于是，几名冒险家就在Rochester的一个冒险家经常出没的酒馆里，相会了。
