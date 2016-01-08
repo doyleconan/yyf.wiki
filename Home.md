@@ -9,7 +9,7 @@
 经过劳模的建议，决定基本设定开放到[pathfinder society legal](http://paizo.com/pathfinderSociety/about/additionalResources)范围，不需要CP购买扩展。然而，本着各种YY build都玩爽的思想，超过[pathfinder society legal](http://paizo.com/pathfinderSociety/about/additionalResources)的build依然可以使用，然而需要靠特殊机制进行限制解决。主要实现方式为通过cp限时召唤完成。详见[[Servant System]]。
 
 * 造卡规则
-详见[[Character Rule]]
+详见 [[造卡规则|Character-Rule]]
 
 * 开团时间   
 团时间会和劳模的RoRL错开，RoRL告一段落的时候，可以切换到这个团上来。当然最近比较忙，至少一月中之后开始吧。
