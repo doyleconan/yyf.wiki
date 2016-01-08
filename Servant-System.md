@@ -2,8 +2,10 @@
 
 通过召唤英灵的形式，实现各种超过本位面配置的特殊build人物。
 
-任何标准玩家(标准build，PFS legal扩展配置)可以通过召唤Servant的形式，召唤Servant PC。被召唤的Servant也是一个普通PC，由另外的PC操纵。
+任何核心/标准玩家(标准build，PFS legal扩展配置)可以通过召唤Servant的形式，召唤Servant PC。被召唤的Servant也是一个普通PC，由另外的PC操纵。
 Servant和Master是独立的两个玩家，可以独立行事。Servant并不需要完全听从Master的指令（虽然从道理上应该听从）。唯一的限制是，Master和Servant必须同时参加冒险，也就是说，队伍中Master和Servant的比例至少是1:1。
+
+注：由于开放PFS legal作为标准扩展，在本wiki中，标准(玩家)=核心(玩家)=PFS legal build
 
 ### Servant/Master配置
 Servant和Master是两个独立的玩家，默认玩家都是Master配置，需要玩Servant PC的玩家(玩家A)，需要找一个现在是标准build的玩家协商(玩家B)，双方达成一致同意后，构成Master/Servant关系，召唤成功。一般而言召唤Servant需要一个召唤阵和特殊仪式，耗时1小时。
