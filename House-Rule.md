@@ -23,13 +23,13 @@
 * **HR-041** 为了提升yy效果，向且仅向玩家开放“致命重击”，当玩家"骰出Natural 20 - Natural - 20 - 命中确认"，DM会根据情况判定是否成功致命重击，一击致死。判定情况包括，被击中者的性质（例如不吃重击等），玩家的RP描述（如何具体是如何飘逸的挥出这一剑的、精准的击中了什么样的要害之类），以及战斗剧情需求。此效果仅对玩家对敌人的攻击有效，敌人不会利用这一规则对玩家造成一击致死。作为一条RP向，并且向玩家偏斜的规则，解释权受到HR-001保护。
 
 **套用劳模团的部分房规**   
-套用劳模团以下房规：
-PbP战斗同时结算的规则   
-Sacred Summoning House Rule 
-战斗后HP恢复   
-Damage Reduction   
-Movement (rule as written)     
-Saving Throw 规则   
-Hit Point Tracking   
+套用劳模团以下房规：   
+* **HR-101** PbP战斗同时结算的规则   
+* **HR-102** Sacred Summoning House Rule 
+* **HR-103** 战斗后HP恢复   
+* **HR-104** Damage Reduction   
+* **HR-105** Movement (rule as written)     
+* **HR-106** Saving Throw 规则   
+* **HR-107** Hit Point Tracking   
 
 [[劳模房规细则|https://github.com/yilinmo/rotrl/wiki/House-Rules]]   
