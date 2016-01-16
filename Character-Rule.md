@@ -10,8 +10,8 @@
 
 ##相关细节规定
 ###Retrain
-允许Retain，但是Retrain需要花费时间，并且玩家提供Retain过程的RP描述。DM可以提供相关的信息帮助完成这些描述。   
-[http://paizo.com/pathfinderRPG/prd/ultimateCampaign/campaignSystems/retraining.html|Retrain Time and Cost]
+允许Retain，但是Retrain需要花费时间，并且玩家提供Retain过程的RP描述。DM可以提供相关的信息帮助完成这些描述。  
+[Retrain Time and Cost](http://paizo.com/pathfinderRPG/prd/ultimateCampaign/campaignSystems/retraining.html)
 ###稀少种族
 允许任何稀缺种族，甚至怪物种族的玩家。但需要玩家按照该种族的行为和价值观进行RP，如果RP并不符合该种族特性，DM可以给以指出，甚至会有一定程度的惩罚。
 
