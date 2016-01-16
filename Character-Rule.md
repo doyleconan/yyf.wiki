@@ -9,6 +9,8 @@
 另外，每个人物需要提供自己的一张人物肖像，如玩家无法提供则由DM给以指定   
 
 ##相关细节规定
+###PFS Legal
+可以参考资源 [[PFS Legal Reference]]
 ###Retrain
 允许Retain，但是Retrain需要花费时间，并且玩家提供Retain过程的RP描述。DM可以提供相关的信息帮助完成这些描述。剧情中会安排适当的间歇期让玩家进行retrain和期间个人行为RP。  
 [Retrain Time and Cost](http://paizo.com/pathfinderRPG/prd/ultimateCampaign/campaignSystems/retraining.html)
