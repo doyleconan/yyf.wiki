@@ -21,3 +21,6 @@
 ##Game Start
 ###第一阶段 命运的初会
 [[Phase01_Rule]]
+
+##登场人物
+[[terra]]
