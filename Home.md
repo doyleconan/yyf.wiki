@@ -24,4 +24,4 @@
 
 ##登场人物
 
-[Terra](https://github.com/doyleconan/yyf/blob/master/terra.org)
+[[Terra, Branford]]
