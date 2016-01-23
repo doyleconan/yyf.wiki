@@ -23,6 +23,7 @@
 ##Game Start
 ###第一阶段 命运的初会
 [[Phase01_Rule]]
+[Game Link](http://www.myth-weavers.com/showthread.php?t=342666)
 
 ##登场人物
 
