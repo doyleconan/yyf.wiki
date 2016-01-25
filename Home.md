@@ -14,6 +14,7 @@
 
 #登场人物
 
+* 玩家人物
 
 | ![](https://raw.githubusercontent.com/doyleconan/yyf/master/img/Terra_face.png) |  |  |
 | --- | --- | --- |
