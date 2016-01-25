@@ -4,8 +4,17 @@
 * 重要链接  
 **PbP游戏链接**   
 (http://www.myth-weavers.com/forumdisplay.php?f=36070)   
-**劳模团 Rise of the Rune Lord 友情链接** [[Wiki链接|https://github.com/yilinmo/rotrl/wiki]] 
+劳模团 Rise of the Rune Lord 友情链接 [[Wiki链接|https://github.com/yilinmo/rotrl/wiki]] 
 
+#冒险日志
+###第一阶段 命运的初会
+[[Phase01_Rule]] / [Game Link](http://www.myth-weavers.com/showthread.php?t=342666)
+
+#登场人物
+
+[[Terra, Branford]]
+
+#基本信息
 * 基本规则   
 鉴于大家现在都对pathfinder更熟悉了，就以pathfinder为基准。另外澄清，除Standard扩展采用PFS的规则外，本团并不采纳完整的PFS规则，比如HitPoint算法，PP的使用等，而且Fame的规则也与PFS的Fame有所区别。
 
@@ -23,10 +32,3 @@
 核心房规就一条，DM具有最终解释权，明文规则之外的，解释不清的，均以DM的解释为准，请相信DM是为了让每一个玩家有最好的跑团体验而做出这些选择的。   
 当然，具体细节的房规如下：[[House Rule]]
 
-##Game Start
-###第一阶段 命运的初会
-[[Phase01_Rule]] / [Game Link](http://www.myth-weavers.com/showthread.php?t=342666)
-
-##登场人物
-
-[[Terra, Branford]]
