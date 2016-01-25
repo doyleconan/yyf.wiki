@@ -33,3 +33,4 @@
 * **HR-107** Hit Point Tracking   
 
 [[劳模房规细则|https://github.com/yilinmo/rotrl/wiki/House-Rules]]   
+[[RuleFAQ]]
