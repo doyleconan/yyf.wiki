@@ -3,7 +3,7 @@
 本着让PC测试各种极限YY配置，T门剧情都开心的思路。同时也让劳模能稍微歇一下，并跑个自己的PC，准备开这个极限YY团。    
 **PbP游戏链接**   
 (http://www.myth-weavers.com/forumdisplay.php?f=36070)
-
+**劳模团 Rise of the Rune Lord [[Wiki链接|https://github.com/yilinmo/rotrl/wiki]] **
 * 基本规则   
 鉴于大家现在都对pathfinder更熟悉了，就以pathfinder为基准。另外澄清，除Standard扩展采用PFS的规则外，本团并不采纳完整的PFS规则，比如HitPoint算法，PP的使用等，而且Fame的规则也与PFS的Fame有所区别。
 
