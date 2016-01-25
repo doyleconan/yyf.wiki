@@ -3,3 +3,6 @@
 ##　背景
 
 ##　[人物卡](https://github.com/doyleconan/yyf/blob/master/terra.org)
+
+## 游戏地图图标
+![](https://github.com/doyleconan/yyf/blob/master/img/Terra_icon.png?raw=true)
