@@ -12,7 +12,7 @@ Servant和Master是两个独立的玩家，默认玩家都是Master配置，需�
 
 ### Servant召唤限制
 为避免各种变态build的出现，但又允许PC玩爽任何一种想要玩的build，Servant PC有如下限制。
-* 使用Servant PC需要消耗10CP，这个CP由被召唤的Servant玩家承担
+* 使用Servant PC需要消耗5CP，这个CP由被召唤的Servant玩家承担
 * Servant只能在游戏中存在有限的时间 (真实世界时间1个月)
 * Servant必须是英灵，被召唤的Servant PC需要为该PC提供至少300字的背景故事，解释该build的成因(不计入CP)
 * 如无特殊特殊条件或者DM允许，同一build的Servant不得被连续召唤，同一玩家也不能连续使用Servant人物。Servant build的间歇期为3个月，玩家的间歇期为1个月。
