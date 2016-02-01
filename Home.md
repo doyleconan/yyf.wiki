@@ -5,6 +5,7 @@
 **PbP游戏链接** (http://www.myth-weavers.com/forumdisplay.php?f=36070)   
 * [[基本信息|Basics]] / [[造卡规则|Character-Rule]] / [[Servant System]] / [[房规|House Rule]]    
 劳模团 Rise of the Rune Lord 友情链接 [[Wiki链接|https://github.com/yilinmo/rotrl/wiki]] 
+* [[CP HP Track|CPHP]]
 
 现在处于造卡阶段，收集够3个PC即可开团。  
 
