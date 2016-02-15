@@ -1,6 +1,6 @@
 #CP
 CP与玩家绑定，CP允许赊欠，最多允许赊欠到-10CP
-
+[[CP相关获取和消费规则|CP Price]]
 |  Player  |   CP  |
 | ---- | ----- |
 | Frankmo | 0 |
