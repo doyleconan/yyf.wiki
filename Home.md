@@ -19,4 +19,4 @@
 
 | ![](https://raw.githubusercontent.com/doyleconan/yyf/master/img/Terra_face.png) |  |  |
 | --- | --- | --- |
-| **[[Terra, Branford]]** |   |   |
+| **[[Terra, Branford]]** |**[[Oberon]]** |   |
