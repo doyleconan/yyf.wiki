@@ -20,3 +20,9 @@
 | ![](https://raw.githubusercontent.com/doyleconan/yyf/master/img/Terra_face.png) |  |  |
 | --- | --- | --- |
 | **[[Terra, Branford]]** |**[[Oberon]]** |   |
+
+* NPC-Heroes
+
+| ![](https://raw.githubusercontent.com/doyleconan/yyf/master/img/Mana_face.png) |  |  |
+| --- | --- | --- |
+| **[[Mana, Kazama]]** |  |   |
