@@ -7,7 +7,7 @@
 劳模团 Rise of the Rune Lord 友情链接 [[Wiki链接|https://github.com/yilinmo/rotrl/wiki]] 
 * [[CP HP Track|CPHP]]
 
-现在处于造卡阶段，收集够3个PC即可开团。  
+现在处于造卡阶段，然而团荒已久，现在开始进入yy扯淡团阶段，等待收集更多PC。 
 
 #冒险日志
 ###第一阶段 命运的初会
