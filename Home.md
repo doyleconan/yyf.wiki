@@ -26,3 +26,8 @@
 | ![](https://raw.githubusercontent.com/doyleconan/yyf/master/img/Mana_face.png) |  |  |
 | --- | --- | --- |
 | **[[Mana, Kazama]]** |  |   |
+
+# 信息整理
+
+* 场景
+[[The First Post]]
